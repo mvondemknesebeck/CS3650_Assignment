@@ -1,4 +1,5 @@
 # CS3650_Assignment
+https://www.figma.com/proto/cSH0Kbh0Gw1S4hpcczvWBG/Untitled?node-id=0-1&t=2wldHTjDMSgwlb1Q-1
 
 ## Banner Registration Usability Test & SUS
 System Tested: Banner Registration Portal
