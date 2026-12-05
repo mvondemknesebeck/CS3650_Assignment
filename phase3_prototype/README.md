@@ -26,8 +26,8 @@ buttons, and error messages against the WCAG 2.1 AA guidelines. Before testing w
 two contrast issues:
 
 - Sidebar Text Contrast (SC 1.4.3): My first draft used dark text on a dark gray sidebar, which was hard to
-read (~1.5:1 contrast). I changed the sidebar background to light gray (#F3F4F6) with dark text (#1E293B),
-raising the contrast to 15.28:1 (AAA Pass).
+read (~1.5:1 contrast). So I changed the sidebar background to light gray (#F3F4F6) with dark text (#1E293B),
+and raising the contrast to 15.28:1 (AAA Pass).
 
 - Button Color Contrast (SC 1.4.3): My light purple buttons (~4.1:1) fell below the 4.5:1 AA
 minimum. I darkened the Search, Submit, and Remove buttons to Purple (#492365), raising
@@ -39,4 +39,28 @@ contrast to 11.4:1 (AAA Pass).
 | SC 1.4.1 Use of Color | Status is not shown by color alone | Badges include clear words. | Pass |
 | SC 2.4.6 Labels | All inputs and sections have clear labels | Every search box and table column has a visible title. | Pass |
 | SC 3.3.1 Error Help | Errors explain what happened and how to fix it | Error popup explains the timeout and gives a "Retry Connection" button. | Pass |
+
+### 3. Usability Testing Results
+
+I tested the Figma prototype with 3 participants. Each person completed two tasks while thinking
+out loud, then filled out the 10 - question SUS survey:
+- Task 1: Register for a Class: Search for CS 14XX for Spring 2027, add it to the summary cart, and click
+Submit.
+- Task 2: Recover from Connection Error: Respond to the Connection Interrupted popup, click Retry
+Connection, and finish registering.
+
+| Participant | Task 1 Time | Task 1 Done? | Task 2 Time | Task 2 Done? | Mistakes / Misclicks | SUS Score |
+| --- | --- | --- | --- | --- | --- | --- |
+| Participant 1 | 10s | Yes | 13s | Yes | 0 | 85.0 |
+| Participant 2 | 13s | Yes | 17s | Yes | 2 | 67.5 |
+| Participant 3 | 11s | Yes | 15s | Yes | 0 | 77.5 |
+| Average / Total | 11.33s | 100% (3/3) | 15.00s | 100% (3/3) | 0.67 avg | 76.67 |
+
+Comparison to Phase 1 and User Feedback
+
+- Better Completion and Speed: In Phase 1 there was 1 out of 3 users who got stuck on a silent search timeout and had to
+refresh the page. In Phase 3 all 3 users finished both tasks in an average of 11.33 seconds for Task 1 and 15.00 seconds for Task 2.
+- SUS Score: The prototype scored an average of 76.67 out of 100, which is above the standard average score of 68.
+- What Worked Well: Participant 1 said the purple buttons acted as a helpful guide for where to click next and Participant 3 said the layout was clean and easy to use.
+- What Confused Users: Participant 2 clicked the "X" in the corner of the error popup twice before clicking "Retry Connection." And participant 3 recovered fine, but mentioned they were not sure why the connection error happened.
 
