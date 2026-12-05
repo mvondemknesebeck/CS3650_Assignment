@@ -64,3 +64,8 @@ refresh the page. In Phase 3 all 3 users finished both tasks in an average of 11
 - What Worked Well: Participant 1 said the purple buttons acted as a helpful guide for where to click next and Participant 3 said the layout was clean and easy to use.
 - What Confused Users: Participant 2 clicked the "X" in the corner of the error popup twice before clicking "Retry Connection." And participant 3 recovered fine, but mentioned they were not sure why the connection error happened.
 
+### 4. Post Mortem
+
+1. In Phase 1 the users got stuck when the search timed out without warning. Adding the top System Connection: Stable / Unstable bar and the Connection Interrupted popup fixed that issue which helped push the average SUS score to 76.67. Participant 1 also pointed out that the Purple buttons acted as a clear guide for what to click next, making the steps feel straightforward and easy instead of cluttered.
+
+2. When moving from black and white wireframes to colored screens I ran into contrast issues on the left search sidebar and buttons. Dark text on the sidebar scored ~1.5:1, and the lighter purple buttons scored ~4.1:1, meaning they both failed the WCAG 2.1 AA test. I fixed this by changing the side bar background to light gray with dark text and darkening the buttons to a darker purple.
