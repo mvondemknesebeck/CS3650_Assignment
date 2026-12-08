@@ -11,6 +11,10 @@ Improving the eWeber Banner Registration layout and fixing the silent timeout wh
 
 **Figma Phase 3 Prototype Link:** https://www.figma.com/proto/cSH0Kbh0Gw1S4hpcczvWBG/Untitled?node-id=0-1&t=2wldHTjDMSgwlb1Q-1
 
+[Executive Elevator Pitch](./Executive_Elevator_Pitch.mp4/)
+
+[Final Presentation With Notes](./Final_Presentation_With_Notes.pdf/)
+
 ## Phases
 - [Phase 1: Empirical Usability](./Phase1_Empirical_Usability/)
 - [Phase 2: IA Mapping](./Phase2_IA_Mapping/)
