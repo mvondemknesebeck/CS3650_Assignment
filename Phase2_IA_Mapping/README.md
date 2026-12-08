@@ -1,1 +1,1 @@
-**Please See:** [Blueprint pdf](./Phase2_IA_Blueprint.pdf/)
+**Please See:** [Phase2_IA_Blueprint.pdf](./Phase2_IA_Blueprint.pdf/)
