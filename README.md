@@ -7,13 +7,13 @@
 Improving the eWeber Banner Registration layout and fixing the silent timeout while saving progress on pending course selection.
 
 ## Links
-**Presentation With Comments Link:** https://docs.google.com/presentation/d/1cQdMymB7A3nq6WazQnbIhJN0FYJnhfID/edit?usp=sharing&ouid=118274869530101526047&rtpof=true&sd=true
+- **Presentation With Comments Link:** https://docs.google.com/presentation/d/1cQdMymB7A3nq6WazQnbIhJN0FYJnhfID/edit?usp=sharing&ouid=118274869530101526047&rtpof=true&sd=true
 
-**Figma Phase 3 Prototype Link:** https://www.figma.com/proto/cSH0Kbh0Gw1S4hpcczvWBG/Untitled?node-id=0-1&t=2wldHTjDMSgwlb1Q-1
+- **Figma Phase 3 Prototype Link:** https://www.figma.com/proto/cSH0Kbh0Gw1S4hpcczvWBG/Untitled?node-id=0-1&t=2wldHTjDMSgwlb1Q-1
 
-[Executive Elevator Pitch](./Executive_Elevator_Pitch.mp4/)
+- **1-Minute Elevator Pitch:** [Executive Elevator Pitch](./Executive_Elevator_Pitch.mp4/)
 
-[Final Presentation With Notes](./Final_Presentation_With_Notes.pdf/)
+- **Slide Presentation:** [Final Presentation With Notes](./Final_Presentation_With_Notes.pdf/)
 
 ## Phases
 - [Phase 1: Empirical Usability](./Phase1_Empirical_Usability/)
